@@ -10,7 +10,7 @@ Key = 97 − (first 6 digits mod 97).
 - [x] "" → Optional.empty()
 - [x] "19800173" → valid EID (Sloubi, 98, n°001, key 73)
 - [x] "1980017" → empty: exactly 8 characters
-- [ ] "1980017A" → empty: digits only
+- [x] "1980017A" → empty: digits only
 - [ ] "49800194" → empty: sex must be 1, 2 or 3 (above 3)
 - [ ] "29800180" → valid: sex 2 (Gagna) accepted, triangulates the sex rule
 - [ ] "09800166" → empty: sex below 1
