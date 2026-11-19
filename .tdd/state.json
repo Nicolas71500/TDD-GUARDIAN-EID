@@ -1,5 +1,5 @@
 {
-  "phase": "RED",
+  "phase": "REFACTOR",
   "mode": "inside-out",
   "feature": "validation de l'EID",
   "justifiedMocks": [],
@@ -8,11 +8,11 @@
     "src/main/java/fr/santa/eid/Eid.java"
   ],
   "unitTestCountAtRed": 3,
-  "currentTest": "\"1980017\" → empty: exactly 8 characters",
-  "testFilesHashAtGreen": "sha256:b2a9d077ffbf01305bf22454600310ffdb563660fdcd3ae2cc53ee55a32db6e0",
+  "currentTest": "\"1980017A\" → empty: digits only",
+  "testFilesHashAtGreen": "sha256:f86fd14e0b78e251707c0c806567b84a91d8bc771fd76715cc9bc536a7fde838",
   "lastRun": {
     "unitGreen": true,
-    "at": "2026-11-19T10:01:11.208Z"
+    "at": "2026-11-19T10:01:27.929Z"
   },
-  "assertionCountAtRefactor": 4
+  "assertionCountAtRefactor": 5
 }

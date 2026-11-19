@@ -10,7 +10,7 @@ public final class Eid {
     }
 
     public static Optional<Eid> parse(String candidate) {
-        if (candidate.length() != LENGTH) {
+        if (candidate.length() != LENGTH || !candidate.matches("[0-9]*")) {
             return Optional.empty();
         }
         return Optional.of(new Eid());
