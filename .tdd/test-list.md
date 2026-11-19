@@ -20,7 +20,7 @@ Key = 97 − (first 6 digits mod 97).
 
 ## Boundaries (expected green on arrival, they document the rules)
 
-- [ ] null → empty
+- [x] null → empty
 - [x] "198001730" → empty: 9 characters
 - [x] "39800187" → valid: sex 3 (Catact)
 - [x] "10000106" → valid: year 00

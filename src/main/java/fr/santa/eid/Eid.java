@@ -13,7 +13,8 @@ public final class Eid {
     }
 
     public static Optional<Eid> parse(String candidate) {
-        if (!EIGHT_DIGITS.matcher(candidate).matches()
+        if (candidate == null
+                || !EIGHT_DIGITS.matcher(candidate).matches()
                 || !hasKnownSex(candidate)
                 || !hasSerialNumber(candidate)
                 || !hasValidControlKey(candidate)) {
