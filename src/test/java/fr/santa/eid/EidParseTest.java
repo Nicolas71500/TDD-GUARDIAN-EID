@@ -45,4 +45,9 @@ class EidParseTest {
     void an_identifier_with_serial_number_000_is_not_an_EID() {
         assertThat(Eid.parse("19800074")).isEmpty();
     }
+
+    @Test
+    void an_identifier_with_a_wrong_control_key_is_not_an_EID() {
+        assertThat(Eid.parse("19800172")).isEmpty();
+    }
 }

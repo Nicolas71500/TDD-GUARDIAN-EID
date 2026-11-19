@@ -1,5 +1,5 @@
 {
-  "phase": "REFACTOR",
+  "phase": "RED",
   "mode": "inside-out",
   "feature": "validation de l'EID",
   "justifiedMocks": [],
@@ -7,12 +7,12 @@
     "src/test/java/fr/santa/eid/EidParseTest.java",
     "src/main/java/fr/santa/eid/Eid.java"
   ],
-  "unitTestCountAtRed": 7,
+  "unitTestCountAtRed": 8,
   "currentTest": "\"19800074\" → empty: serial 000 forbidden",
   "testFilesHashAtGreen": "sha256:41d5557b7b52e8df1b3b7f3f98fdedf4bcbee0a5d895b6334e2069cdeeb53785",
   "lastRun": {
     "unitGreen": true,
-    "at": "2026-11-19T10:04:01.344Z"
+    "at": "2026-11-19T10:04:21.893Z"
   },
   "assertionCountAtRefactor": 9
 }
