@@ -35,4 +35,9 @@ class EidParseTest {
     void a_Gagna_elf_identifier_is_an_EID() {
         assertThat(Eid.parse("29800180")).isPresent();
     }
+
+    @Test
+    void an_identifier_with_a_sex_0_is_not_an_EID() {
+        assertThat(Eid.parse("09800166")).isEmpty();
+    }
 }
