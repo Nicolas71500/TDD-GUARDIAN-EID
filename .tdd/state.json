@@ -1,10 +1,18 @@
 {
-  "phase": "RED",
+  "phase": "REFACTOR",
   "mode": "inside-out",
   "feature": "validation de l'EID",
   "justifiedMocks": [],
   "touchedFiles": [
-    "src/test/java/fr/santa/eid/EidParseTest.java"
+    "src/test/java/fr/santa/eid/EidParseTest.java",
+    "src/main/java/fr/santa/eid/Eid.java"
   ],
-  "unitTestCountAtRed": 0
+  "unitTestCountAtRed": 0,
+  "currentTest": "\"\" → Optional.empty()",
+  "testFilesHashAtGreen": "sha256:dc12a0b62053a826d6dcdf3c7a0415e3de6ce31bd40e59c31e0eabeeed724e46",
+  "lastRun": {
+    "unitGreen": true,
+    "at": "2026-11-19T09:57:51.619Z"
+  },
+  "assertionCountAtRefactor": 2
 }
