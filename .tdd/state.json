@@ -1,5 +1,5 @@
 {
-  "phase": "RED",
+  "phase": "REFACTOR",
   "mode": "inside-out",
   "feature": "validation de l'EID",
   "justifiedMocks": [],
@@ -8,11 +8,11 @@
     "src/main/java/fr/santa/eid/Eid.java"
   ],
   "unitTestCountAtRed": 1,
-  "currentTest": "\"\" → Optional.empty()",
-  "testFilesHashAtGreen": "sha256:dc12a0b62053a826d6dcdf3c7a0415e3de6ce31bd40e59c31e0eabeeed724e46",
+  "currentTest": "\"19800173\" → valid EID (Sloubi, 98, n°001, key 73)",
+  "testFilesHashAtGreen": "sha256:7f53ecf9602885ac4d9228a2ae1d3f28667a7225c77c051ca27de4e829425692",
   "lastRun": {
     "unitGreen": true,
-    "at": "2026-11-19T09:59:46.793Z"
+    "at": "2026-11-19T10:00:03.858Z"
   },
-  "assertionCountAtRefactor": 2
+  "assertionCountAtRefactor": 3
 }

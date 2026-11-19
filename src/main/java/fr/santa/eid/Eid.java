@@ -8,6 +8,9 @@ public final class Eid {
     }
 
     public static Optional<Eid> parse(String candidate) {
-        return Optional.empty();
+        if (candidate.isEmpty()) {
+            return Optional.empty();
+        }
+        return Optional.of(new Eid());
     }
 }
