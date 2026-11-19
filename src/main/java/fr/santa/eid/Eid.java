@@ -18,6 +18,6 @@ public final class Eid {
     }
 
     private static boolean hasKnownSex(String candidate) {
-        return candidate.charAt(0) <= '3';
+        return candidate.charAt(0) >= '1' && candidate.charAt(0) <= '3';
     }
 }
