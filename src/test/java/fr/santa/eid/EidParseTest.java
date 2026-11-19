@@ -40,4 +40,9 @@ class EidParseTest {
     void an_identifier_with_a_sex_0_is_not_an_EID() {
         assertThat(Eid.parse("09800166")).isEmpty();
     }
+
+    @Test
+    void an_identifier_with_serial_number_000_is_not_an_EID() {
+        assertThat(Eid.parse("19800074")).isEmpty();
+    }
 }
