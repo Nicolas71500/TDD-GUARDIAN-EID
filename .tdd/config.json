@@ -45,8 +45,8 @@
   ],
   "mutationCommand": "mvn -q org.pitest:pitest-maven:mutationCoverage",
   "reviewBetweenItems": true,
-  "commitOnGreen": true,
-  "commitOnRefactor": true,
+  "commitOnGreen": false,
+  "commitOnRefactor": false,
   "strict": true,
   "stack": {
     "language": "Java",

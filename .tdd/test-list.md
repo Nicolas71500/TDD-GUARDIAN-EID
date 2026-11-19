@@ -7,7 +7,7 @@ Key = 97 − (first 6 digits mod 97).
 
 ## Rules (each example forces one more piece of code)
 
-- [ ] "" → Optional.empty()
+- [x] "" → Optional.empty()
 - [ ] "19800173" → valid EID (Sloubi, 98, n°001, key 73)
 - [ ] "1980017" → empty: exactly 8 characters
 - [ ] "1980017A" → empty: digits only

@@ -10,4 +10,9 @@ class EidParseTest {
     void an_empty_identifier_is_not_an_EID() {
         assertThat(Eid.parse("")).isEmpty();
     }
+
+    @Test
+    void a_well_formed_identifier_with_the_right_control_key_is_an_EID() {
+        assertThat(Eid.parse("19800173")).isPresent();
+    }
 }
