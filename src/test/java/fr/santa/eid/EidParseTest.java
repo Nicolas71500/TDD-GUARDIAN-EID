@@ -15,4 +15,9 @@ class EidParseTest {
     void a_well_formed_identifier_with_the_right_control_key_is_an_EID() {
         assertThat(Eid.parse("19800173")).isPresent();
     }
+
+    @Test
+    void an_identifier_shorter_than_8_characters_is_not_an_EID() {
+        assertThat(Eid.parse("1980017")).isEmpty();
+    }
 }
