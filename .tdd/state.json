@@ -1,5 +1,5 @@
 {
-  "phase": "REFACTOR",
+  "phase": "RED",
   "mode": "inside-out",
   "feature": "validation de l'EID",
   "justifiedMocks": [],
@@ -7,12 +7,12 @@
     "src/test/java/fr/santa/eid/EidParseTest.java",
     "src/main/java/fr/santa/eid/Eid.java"
   ],
-  "unitTestCountAtRed": 4,
+  "unitTestCountAtRed": 5,
   "currentTest": "\"49800194\" → empty: sex must be 1, 2 or 3 (above 3)",
   "testFilesHashAtGreen": "sha256:27647a5d383e4dcb6e550a095d3178fe8eb9c89966ce15f5e542159682d4cdff",
   "lastRun": {
     "unitGreen": true,
-    "at": "2026-11-19T10:02:06.435Z"
+    "at": "2026-11-19T10:02:31.195Z"
   },
   "assertionCountAtRefactor": 6
 }
