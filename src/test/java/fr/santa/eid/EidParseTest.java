@@ -20,4 +20,9 @@ class EidParseTest {
     void an_identifier_shorter_than_8_characters_is_not_an_EID() {
         assertThat(Eid.parse("1980017")).isEmpty();
     }
+
+    @Test
+    void an_identifier_containing_a_letter_is_not_an_EID() {
+        assertThat(Eid.parse("1980017A")).isEmpty();
+    }
 }
