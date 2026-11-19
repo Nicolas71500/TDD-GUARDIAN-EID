@@ -15,7 +15,7 @@ Key = 97 − (first 6 digits mod 97).
 - [x] "29800180" → valid: sex 2 (Gagna) accepted, triangulates the sex rule
 - [x] "09800166" → empty: sex below 1
 - [x] "19800074" → empty: serial 000 forbidden
-- [ ] "19800172" → empty: control key must equal 97 − (198001 mod 97) = 73
+- [x] "19800172" → empty: control key must equal 97 − (198001 mod 97) = 73
 - [ ] "19807301" → valid: key 01 (198073 mod 97 = 96), triangulates the key computation
 
 ## Boundaries (expected green on arrival, they document the rules)
