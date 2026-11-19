@@ -1,0 +1,55 @@
+{
+  "defaultMode": "outside-in",
+  "testCommand": "mvn -q test -Dtest=\"!*AcceptanceTest\"",
+  "acceptanceCommand": "mvn -q test -Dtest=\"*AcceptanceTest\"",
+  "testFilePatterns": [
+    "src/test/**"
+  ],
+  "acceptanceTestPatterns": [
+    "src/test/**/acceptance/**",
+    "**/*AcceptanceTest.java"
+  ],
+  "fakePatterns": [
+    "src/test/**/fakes/**"
+  ],
+  "testSupportPatterns": [
+    "src/test/**/builders/**",
+    "src/test/**/assertions/**"
+  ],
+  "assertionMethodPatterns": [
+    "\\bassertThat\\("
+  ],
+  "sourceFilePatterns": [
+    "src/main/**"
+  ],
+  "freeFilePatterns": [
+    "*.md",
+    ".tdd/test-list.md",
+    "docs/**",
+    "pom.xml",
+    ".gitignore"
+  ],
+  "mockPolicy": {
+    "inside-out": "allow",
+    "outside-in": "justify"
+  },
+  "mockPatterns": [
+    "jest\\.(?:fn|mock|spyOn)\\(",
+    "vi\\.(?:fn|mock|spyOn)\\(",
+    "sinon\\.(?:mock|stub|spy)\\(",
+    "\\bmock\\.(?:fn|method)\\(",
+    "\\bMockito\\.(?:mock|verify|when)\\(|@Mock\\b|\\bverify\\(",
+    "\\b(?:Magic)?Mock\\(|\\bpatch(?:\\.object)?\\(|\\.assert_called\\w*\\(",
+    "\\bnew Mock<",
+    "\\bSubstitute\\.For<"
+  ],
+  "mutationCommand": "mvn -q org.pitest:pitest-maven:mutationCoverage",
+  "reviewBetweenItems": true,
+  "commitOnGreen": true,
+  "commitOnRefactor": true,
+  "strict": true,
+  "stack": {
+    "language": "Java",
+    "testing": "JUnit 5 + AssertJ"
+  }
+}

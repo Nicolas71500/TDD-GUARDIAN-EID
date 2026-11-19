@@ -1,0 +1,8 @@
+{
+  "phase": "RED",
+  "mode": "inside-out",
+  "feature": "validation de l'EID",
+  "justifiedMocks": [],
+  "touchedFiles": [],
+  "unitTestCountAtRed": 0
+}
