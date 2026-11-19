@@ -13,7 +13,8 @@ public final class Eid {
     public static Optional<Eid> parse(String candidate) {
         if (!EIGHT_DIGITS.matcher(candidate).matches()
                 || !hasKnownSex(candidate)
-                || !hasSerialNumber(candidate)) {
+                || !hasSerialNumber(candidate)
+                || Integer.parseInt(candidate.substring(6, 8)) != 97 - Integer.parseInt(candidate.substring(0, 6)) % 97) {
             return Optional.empty();
         }
         return Optional.of(new Eid());
