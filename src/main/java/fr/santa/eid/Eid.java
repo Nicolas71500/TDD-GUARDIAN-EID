@@ -11,7 +11,8 @@ public final class Eid {
     }
 
     public static Optional<Eid> parse(String candidate) {
-        if (!EIGHT_DIGITS.matcher(candidate).matches() || !hasKnownSex(candidate)) {
+        if (!EIGHT_DIGITS.matcher(candidate).matches() || !hasKnownSex(candidate)
+                || candidate.substring(3, 6).equals("000")) {
             return Optional.empty();
         }
         return Optional.of(new Eid());
