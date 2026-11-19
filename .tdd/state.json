@@ -1,5 +1,5 @@
 {
-  "phase": "RED",
+  "phase": "REFACTOR",
   "mode": "inside-out",
   "feature": "validation de l'EID",
   "justifiedMocks": [],
@@ -8,11 +8,11 @@
     "src/main/java/fr/santa/eid/Eid.java"
   ],
   "unitTestCountAtRed": 5,
-  "currentTest": "\"49800194\" → empty: sex must be 1, 2 or 3 (above 3)",
-  "testFilesHashAtGreen": "sha256:27647a5d383e4dcb6e550a095d3178fe8eb9c89966ce15f5e542159682d4cdff",
+  "currentTest": "\"29800180\" → valid: sex 2 (Gagna) accepted, triangulates the sex rule",
+  "testFilesHashAtGreen": "sha256:c45ef8f756015c4861100fc051bce5b659eb4e7480603f36fdb3469708d6af5e",
   "lastRun": {
     "unitGreen": true,
-    "at": "2026-11-19T10:02:31.195Z"
+    "at": "2026-11-19T10:02:48.562Z"
   },
-  "assertionCountAtRefactor": 6
+  "assertionCountAtRefactor": 7
 }
