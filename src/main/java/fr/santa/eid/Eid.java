@@ -4,11 +4,13 @@ import java.util.Optional;
 
 public final class Eid {
 
+    private static final int LENGTH = 8;
+
     private Eid() {
     }
 
     public static Optional<Eid> parse(String candidate) {
-        if (candidate.length() != 8) {
+        if (candidate.length() != LENGTH) {
             return Optional.empty();
         }
         return Optional.of(new Eid());
