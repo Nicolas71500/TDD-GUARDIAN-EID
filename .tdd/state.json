@@ -3,6 +3,8 @@
   "mode": "inside-out",
   "feature": "validation de l'EID",
   "justifiedMocks": [],
-  "touchedFiles": [],
+  "touchedFiles": [
+    "src/test/java/fr/santa/eid/EidParseTest.java"
+  ],
   "unitTestCountAtRed": 0
 }
