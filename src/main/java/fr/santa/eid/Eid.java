@@ -8,7 +8,7 @@ public final class Eid {
     }
 
     public static Optional<Eid> parse(String candidate) {
-        if (candidate.isEmpty()) {
+        if (candidate.length() != 8) {
             return Optional.empty();
         }
         return Optional.of(new Eid());
