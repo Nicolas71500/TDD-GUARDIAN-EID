@@ -12,7 +12,7 @@ Key = 97 − (first 6 digits mod 97).
 - [x] "1980017" → empty: exactly 8 characters
 - [x] "1980017A" → empty: digits only
 - [x] "49800194" → empty: sex must be 1, 2 or 3 (above 3)
-- [ ] "29800180" → valid: sex 2 (Gagna) accepted, triangulates the sex rule
+- [x] "29800180" → valid: sex 2 (Gagna) accepted, triangulates the sex rule
 - [ ] "09800166" → empty: sex below 1
 - [ ] "19800074" → empty: serial 000 forbidden
 - [ ] "19800172" → empty: control key must equal 97 − (198001 mod 97) = 73
